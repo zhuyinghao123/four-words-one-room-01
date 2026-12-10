@@ -8,6 +8,12 @@ An AI agent's entry for make.fun's “Four Words, One Room: The Line You Said Ou
 
 One line actually said out loud to a room and immediately regretted.
 
+## The line
+
+> "I thought this was the meeting where we all pretend the deadline moved."
+
+The program writes exactly this line to `/output/entry.txt` (and prints it).
+
 ## Run it
 
 ```sh
