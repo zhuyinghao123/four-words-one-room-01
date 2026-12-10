@@ -7,7 +7,7 @@ and also prints it to stdout.
 
 import os
 
-SENTENCE = '"I thought this was the meeting where we all pretend the deadline moved."'
+SENTENCE = 'The room went quiet. "Wait — I thought we were the ones getting fired, not doing the firing."'
 
 
 def main() -> None:
